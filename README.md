@@ -2,7 +2,6 @@
 
 A web app that helps people track their spending, stay within budgets, save for goals and learn basic personal finance. A small set of AI agents works behind it: one categorizes expenses, one watches budgets, one tracks goals, and one answers financial-literacy questions from a curated knowledge base.
 
-Built as a B.Tech Capstone Project (MDM Generative AI), Pimpri Chinchwad College of Engineering, 2026–27. Group G2 / Grp_Cap_17.
 
 ## Features
 
